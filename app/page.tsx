@@ -184,6 +184,100 @@ and logistics coordination.
           </div>
         </div>
       </section>
+      <section id="work" className="mx-auto max-w-5xl px-6 py-24">
+        <p className="mb-2 text-sm font-medium tracking-wide text-zinc-500">
+          SELECTED WORK
+        </p>
+        <h2 className="mb-12 text-3xl font-bold text-zinc-900">
+          Featured Projects
+        </h2>
+
+        <div className="grid gap-8 sm:grid-cols-2">
+          <div className="rounded-xl border border-zinc-200 p-6">
+            <h3 className="mb-2 text-lg font-semibold text-zinc-900">
+              LiveMargin &mdash; B2B SaaS PRD
+            </h3>
+            <p className="mb-4 text-sm leading-6 text-zinc-600">
+              A complete product requirements document for a B2B SaaS margin-tracking
+              tool, covering problem framing, user flows, and feature prioritization.
+            </p>
+            <p className="text-xs font-medium tracking-wide text-zinc-400">
+              PRD &middot; PRODUCT STRATEGY
+            </p>
+          </div>
+
+          <div className="rounded-xl border border-zinc-200 p-6">
+            <h3 className="mb-2 text-lg font-semibold text-zinc-900">
+              Resolve &mdash; Dispute Resolution Prototype
+            </h3>
+            <p className="mb-4 text-sm leading-6 text-zinc-600">
+              A clickable prototype for a Zomato-style dispute resolution flow,
+              designed to reduce resolution time and improve user trust.
+            </p>
+            <p className="text-xs font-medium tracking-wide text-zinc-400">
+              PROTOTYPE &middot; UX FLOW
+            </p>
+          </div>
+
+          <div className="rounded-xl border border-zinc-200 p-6">
+            <h3 className="mb-2 text-lg font-semibold text-zinc-900">
+              AI Tutor &mdash; Gemini API
+            </h3>
+            <p className="mb-4 text-sm leading-6 text-zinc-600">
+              A self-built AI tutoring tool using Google&apos;s Gemini API, exploring
+              conversational learning flows and prompt design.
+            </p>
+            <p className="text-xs font-medium tracking-wide text-zinc-400">
+              AI PRODUCT &middot; GEMINI API
+            </p>
+          </div>
+
+          <div className="rounded-xl border border-zinc-200 p-6">
+            <h3 className="mb-2 text-lg font-semibold text-zinc-900">
+              Fintech Onboarding Funnel Analysis
+            </h3>
+            <p className="mb-4 text-sm leading-6 text-zinc-600">
+              A synthetic analytics project built in Python and pandas, analyzing
+              conversion funnels, channel segmentation, and cohort retention.
+            </p>
+            <p className="text-xs font-medium tracking-wide text-zinc-400">
+              ANALYTICS &middot; PYTHON
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="contact" className="bg-zinc-900 px-6 py-24 text-center">
+        <h2 className="mb-4 text-3xl font-bold text-white">
+          Let&apos;s Build Something Together
+        </h2>
+        <p className="mx-auto mb-8 max-w-xl text-base leading-7 text-zinc-300">
+          Whether you&apos;re hiring a Product Manager or want to talk through an idea,
+          I&apos;d love to hear from you.
+        </p>
+        <div className="flex flex-wrap items-center justify-center gap-4">
+          <a
+            href="mailto:mohitchahar0223@gmail.com"
+            className="rounded-full bg-white px-6 py-3 text-sm font-medium text-zinc-900 hover:bg-zinc-200"
+          >
+            ✉️ Email me
+          </a>
+          <a
+            href="https://www.linkedin.com/in/www.linkedin.com/in/mohitchahar0223/"
+            className="rounded-full border border-zinc-600 px-6 py-3 text-sm font-medium text-white hover:bg-zinc-800"
+          >
+            🔗 LinkedIn
+          </a>
+          <a
+            href="/resume.pdf"
+            className="rounded-full border border-zinc-600 px-6 py-3 text-sm font-medium text-white hover:bg-zinc-800"
+          >
+            📄 Download Resume
+          </a>
+        </div>
+        <p className="mt-16 text-xs text-zinc-500">
+          © 2026 Mohit. All rights reserved.
+        </p>
+      </section>
     </>
   );
 }
