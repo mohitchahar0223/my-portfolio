@@ -3,7 +3,7 @@ export default function Home() {
     <>
       <nav className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between bg-white/80 backdrop-blur px-8 py-4 shadow-sm">
         <a href="#top" className="text-lg font-semibold text-zinc-900">
-          Mohit.
+          Mohit Chahar
         </a>
         <div className="hidden gap-6 text-sm font-medium text-zinc-600 sm:flex">
           <a href="#about" className="hover:text-zinc-900">About</a>
