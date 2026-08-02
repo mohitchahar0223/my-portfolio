@@ -293,7 +293,7 @@ and logistics coordination.
             ✉️ Email me
           </a>
           <a
-            href="https://www.linkedin.com/in/www.linkedin.com/in/mohitchahar0223/"
+            href="https://www.linkedin.com/in/mohitchahar0223/"
             className="rounded-full border border-zinc-700 px-6 py-3 text-sm font-medium text-white hover:bg-zinc-900"
           >
             🔗 LinkedIn
